@@ -44,6 +44,7 @@
       font-size: clamp(1.5rem, 4.6vw, 2rem);
       line-height: 1.3;
       letter-spacing: -0.04em;
+      word-break: keep-all;
       overflow-wrap: anywhere;
     }
     p {
@@ -83,7 +84,7 @@
     let automaticDownload;
 
     function showDownloadRequest() {
-      document.getElementById('heading').textContent = '설치 파일 다운로드를 요청했습니다';
+      document.getElementById('heading').textContent = '다운로드를 요청했습니다';
       document.getElementById('instructions').textContent =
         '브라우저의 다운로드 목록에서 진행 상태를 확인하세요. 다운로드가 시작되지 않으면 아래 버튼을 눌러 주세요.';
       download.textContent = '설치 파일 다시 받기';
